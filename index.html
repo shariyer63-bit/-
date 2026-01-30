@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Message</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background-color: black;
+      color: white;
+      font-family: "Segoe UI", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 900px;
+      font-size: 22px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.2em;
+      background: white;
+      margin-left: 5px;
+      animation: blink 0.8s infinite;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <span id="text"></span><span class="cursor"></span>
+  </div>
+
+  <script>
+    const message = `Ami tor jonno ay ring ta kinsilam tai toke diye dilam asa kori toi ayta grohon korbi.
+Tor kinar karon e ayta ami onno kauke dite parbo na.
+R toi to janos e ay somoy ta koto ta gorotto porno.
+Asa kori tor ay present time ta toi nosto korbi na.
+
+R amio chaitase na amr ay ogusalo life er jonno onno karo sondor life nosto hok.
+Amr ay bisoy ta onk agey boja ochit asilo amr karon tor life ta nosto hoite pare but ami boji nai.
+
+Ami jani toi onk kosto pabi but toi future e bojte parbi aytai tor jonno vlo hoisse.
+Akhon tor mone onek prosno ashbo ami jani but oigular answer ami dite parbo na.
+
+Ami jani ami akhon theke tor cokh e akjon devil hoiya jamo
+but toi future e bojbi aytai thik.
+
+R toi amr theke onk onk onk vlo pola pabi
+r amr theke better polar ovab nai
+r toi odr deserve korosh.
+
+So amre voila jauai tor jonno vlo hobo.
+R toi amr ay chapter plus amr nam tau voila ja
+r toi tor life ta enjoy kor
+r aytai tor jonno vlo hobo.
+
+R toi hoile alor protik
+r ami ondhokarer protik
+ay hisabe boija ne
+alo r ondhokar kohono aksathe thakte pare na.
+R ak sathe na thakai vlo. 😅
+
+And sorry for everything.
+Ami jani toi amre maf korbi na
+but parle amk maf koira dis.
+
+R thanks for everything
+amre vlo kiso somoy gift korar jonno.
+
+R sorbosesh e akta kotha
+jodi baiccha thakle future e kono din dekha hoy
+tore ami sofol obosthay dekhte chai.
+
+Asa kori toi new sopno dekhbi
+plus oita poron korbi
+r tor jei kaj ta vlo lage
+toi oitai korbi. 🤞🤞
+
+And, Bye. 🥰💝 😌😌`;
+
+    let index = 0;
+    const speed = 25; // typing speed
+
+    function typeText() {
+      if (index < message.length) {
+        document.getElementById("text").textContent += message.charAt(index);
+        index++;
+        setTimeout(typeText, speed);
+      }
+    }
+
+    typeText();
+  </script>
+
+</body>
+</html>
